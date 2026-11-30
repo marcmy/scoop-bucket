@@ -1,5 +1,5 @@
 {
-    "version": "46362728530",
+    "version": "46364844732",
     "description": "Custom qBittorrent build paired with marcmy/libtorrent custom/qbittorrent-2.1.",
     "homepage": "https://github.com/marcmy/qBittorrent",
     "license": {
@@ -17,8 +17,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://nightly.link/marcmy/qBittorrent/actions/runs/46362728530/qBittorrent-Custom_Windows-x64_libtorrent-custom-qbittorrent-2.1-b37027719d7c.zip",
-            "hash": "45e3b23de81df6e339f034019ced9e053dc697604621ed228673bc8e9a8c0426",
+            "url": "https://nightly.link/marcmy/qBittorrent/actions/runs/46364844732/qBittorrent-Custom_Windows-x64_libtorrent-custom-qbittorrent-2.1-b37027719d7c.zip",
+            "hash": "55c8afb5bf4e7ca5280188419f66a339a105c06e1a5de3255e5e7f638845ae76",
             "extract_dir": "qBittorrent"
         }
     },
