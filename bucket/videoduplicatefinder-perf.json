@@ -1,12 +1,12 @@
 {
     "homepage": "https://github.com/marcmy/videoduplicatefinder",
     "description": "Video Duplicate Finder 4.1 performance GUI from Marc's native FFmpeg branch (Native AOT)",
-    "version": "4.1.0-perf-git-20261120-0713",
+    "version": "4.1.0-perf-git-20261130-0939",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
             "url": "https://github.com/marcmy/videoduplicatefinder/releases/download/4.1.x/GUI-win-x64.zip",
-            "hash": "ce915fe924b84ae5868e48f0b9a70a4100ebca63ceb0ea0cf3aec651f3d487a3"
+            "hash": "6a9629da6b130887febb00666c57e88928f6cd2b3f447736da44474c3a941b79"
         }
     },
     "shortcuts": [
