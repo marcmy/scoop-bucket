@@ -1,10 +1,10 @@
 {
-    "version": "46520485894",
+    "version": "46570092305",
     "description": "Custom FlareSolverr build automatically tracking FlareSolverr/FlareSolverr upstream master.",
     "homepage": "https://github.com/marcmy/FlareSolverr",
     "license": "MIT",
-    "url": "https://nightly.link/marcmy/FlareSolverr/actions/runs/46520485894/FlareSolverr-Custom_Windows-x64-f57083ff932c.zip",
-    "hash": "11d8ccbf0638bb94e6ef622b298f3d8d557e290aed3b86ca0720eb367c8f336b",
+    "url": "https://nightly.link/marcmy/FlareSolverr/actions/runs/46570092305/FlareSolverr-Custom_Windows-x64-94228acf8577.zip",
+    "hash": "08dde334dd8a17b6fada8752e95cee87a4a9f9b0f9040cc0ac3888a281ecf09e",
     "extract_dir": "flaresolverr",
     "bin": "flaresolverr.exe",
     "checkver": {
