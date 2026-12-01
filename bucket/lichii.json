@@ -1,12 +1,12 @@
 {
-    "version": "410",
+    "version": "453",
     "description": "Experimental open-source Nintendo Switch and Switch 2 emulator (Windows x64 PGO build).",
     "homepage": "https://github.com/zortos293/Lichii",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zortos293/Lichii/releases/download/build-410/lichii-windows-x86_64-pgo.zip",
-            "hash": "1234366a25122496607ad1ec3d65ee2ee680e82ab4a350e07af2c91e917b04e1"
+            "url": "https://github.com/zortos293/Lichii/releases/download/build-453/lichii-windows-x86_64-pgo.zip",
+            "hash": "ae20a9a3254f75d1e311d426c84b80225f799239b8c997d219b004256e39cd40"
         }
     },
     "bin": [
