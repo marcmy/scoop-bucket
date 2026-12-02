@@ -1,13 +1,13 @@
 {
-    "version": "46762827637",
+    "version": "46865021570",
     "description": "Custom Jackett build automatically tracking Jackett/Jackett upstream master.",
     "homepage": "https://github.com/marcmy/Jackett",
     "license": {
         "identifier": "GPL-2.0-or-later",
         "url": "https://github.com/marcmy/Jackett/blob/master/LICENSE"
     },
-    "url": "https://nightly.link/marcmy/Jackett/actions/runs/46762827637/Jackett-Custom_Windows-x86-e843208d29ce.zip",
-    "hash": "1e3853496b51eee32e339fb7e06ec02cc47a7e941f8ff479c748b028c3b59995",
+    "url": "https://nightly.link/marcmy/Jackett/actions/runs/46865021570/Jackett-Custom_Windows-x86-c74c420e8b4a.zip",
+    "hash": "57a662ab71d54c25eb57c41b5598aff8e1086ae3e8b0912531975f9db393c328",
     "extract_dir": "Jackett",
     "shortcuts": [
         [
