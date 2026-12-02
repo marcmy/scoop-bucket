@@ -1,12 +1,12 @@
 {
-    "version": "20261127.2005",
+    "version": "20261202.0253",
     "description": "Tray app that automatically adjusts Razer HyperPolling dongle polling rate based on foreground or running processes.",
     "homepage": "https://github.com/marcmy/RazerAutoPollingRate",
     "license": "ISC",
     "architecture": {
         "64bit": {
-            "url": "https://nightly.link/marcmy/RazerAutoPollingRate/actions/runs/46061226260/RazerAutoPollingRate-Scoop-main-20261127.2005-580163105e6e500a0d62e996cfd93e8080bf04f7.zip",
-            "hash": "4a342b98bbb375061508985c34949feba30d5ce3f12070bb3b81c89182fc8e64"
+            "url": "https://nightly.link/marcmy/RazerAutoPollingRate/actions/runs/46798399529/RazerAutoPollingRate-Scoop-main-20261202.0253-a391b4520cbf077bed96c7134edf3984807bd1f6.zip",
+            "hash": "319c42d0bfc8cf880b467eb99a8c1eac9cf223ffde2fd496260ed0fdbf4a095e"
         }
     },
     "extract_dir": "lib/net45",
