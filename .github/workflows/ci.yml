@@ -43,7 +43,7 @@ jobs:
             throw 'PSGallery registration is required for module caching'
           }
       - name: Init Test Suite
-        uses: potatoqualitee/psmodulecache@8c76bdb3559f63eb2f65d2b77b7126a34121fbe1 # main 2026-06-18
+        uses: potatoqualitee/psmodulecache@6ddbb51013cf9f558d8c6346aba1b82e4fd1d969 # main 2026-06-18
         with:
           modules-to-cache: BuildHelpers
           shell: powershell
@@ -72,7 +72,7 @@ jobs:
           path: scoop_core
           persist-credentials: false
       - name: Init Test Suite
-        uses: potatoqualitee/psmodulecache@8c76bdb3559f63eb2f65d2b77b7126a34121fbe1 # main 2026-06-18
+        uses: potatoqualitee/psmodulecache@6ddbb51013cf9f558d8c6346aba1b82e4fd1d969 # main 2026-06-18
         with:
           modules-to-cache: BuildHelpers
           shell: pwsh
