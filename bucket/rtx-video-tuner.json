@@ -1,11 +1,11 @@
 {
-    "version": "20261216.155147",
+    "version": "20261216.164039",
     "description": "Portable GUI for NVIDIA RTX Video Super Resolution and HDR settings.",
     "homepage": "https://github.com/marcmy/RTX-Video-Tuner",
     "license": "MIT",
-    "url": "https://github.com/marcmy/RTX-Video-Tuner/archive/66edb34090f92d2485a6ff65a3c97d522da77895.zip",
-    "hash": "5eb52919ef12dee30daccf8a3a0fba40fb61b23ff02a8fffcee8834f0135ece0",
-    "extract_dir": "RTX-Video-Tuner-66edb34090f92d2485a6ff65a3c97d522da77895",
+    "url": "https://github.com/marcmy/RTX-Video-Tuner/archive/4785a60fb7e484f3353b5277a0198081f88f5c77.zip",
+    "hash": "c99abc479e559515bef72c13800fcd343b0a6c20d3ecba2fe713ec7319dcc4f4",
+    "extract_dir": "RTX-Video-Tuner-4785a60fb7e484f3353b5277a0198081f88f5c77",
     "bin": [
         [
             "Launch-RTX-Video-Tuner.cmd",
