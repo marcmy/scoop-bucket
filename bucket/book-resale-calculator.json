@@ -1,12 +1,12 @@
 {
-    "version": "2.0.0-alpha.1",
+    "version": "2.0.0-alpha.2",
     "description": "Portable desktop calculator for book resale fees, shipping and return on investment.",
     "homepage": "https://github.com/marcmy/book-resale-calculator",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/marcmy/book-resale-calculator/releases/download/v2.0.0-alpha.1/BookResaleCalculator-2.0.0-alpha.1-Windows-x64.exe#/BookResaleCalculator.exe",
-            "hash": "710822f96e7afc9fe79dda66a63bbbf768bf72991ad2b0346de44962b34248d4"
+            "url": "https://github.com/marcmy/book-resale-calculator/releases/download/v2.0.0-alpha.2/BookResaleCalculator-2.0.0-alpha.2-Windows-x64.exe#/BookResaleCalculator.exe",
+            "hash": "0c1310ee383be743b4aee071aa0c0370c316610a37f02e232582babd06a723cc"
         }
     },
     "bin": [
