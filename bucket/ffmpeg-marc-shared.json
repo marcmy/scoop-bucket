@@ -1,12 +1,12 @@
 {
     "homepage": "https://github.com/marcmy/FFmpeg-Builds",
     "description": "Hourly FFmpeg master win64 GPLv3 shared build from Marc's FFmpeg-Builds fork",
-    "version": "20261217.204024",
+    "version": "20261218.054031",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/marcmy/FFmpeg-Builds/releases/download/ffmpeg-20261217.204024-win64-marc-shared/ffmpeg-20261217.204024-win64-marc-shared.zip",
-            "hash": "a4159cd6a689663549db2e8ff9befe17e7426de9a3588c713f95826f07ba318d"
+            "url": "https://github.com/marcmy/FFmpeg-Builds/releases/download/ffmpeg-20261218.054031-win64-marc-shared/ffmpeg-20261218.054031-win64-marc-shared.zip",
+            "hash": "2e0aa5be974f697741d1c0a63203b22bc3ae7fb34d3b0713a1563554e29c42e9"
         }
     },
     "pre_install": [
