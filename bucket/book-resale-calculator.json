@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/marcmy/book-resale-calculator/releases/download/v2.0.0-alpha.2/BookResaleCalculator-2.0.0-alpha.2-Windows-x64.exe#/BookResaleCalculator.exe",
-            "hash": "0c1310ee383be743b4aee071aa0c0370c316610a37f02e232582babd06a723cc"
+            "hash": "a40cf0f3f8448fd5385e84edd861a89e9bfd83e1b7a40f8e896a27df86e3a9fb"
         }
     },
     "bin": [
