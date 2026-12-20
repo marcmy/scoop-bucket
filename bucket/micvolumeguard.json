@@ -1,12 +1,12 @@
 {
-    "version": "49931670874",
+    "version": "50674114354",
     "description": "Native Windows microphone volume guard that uses Core Audio notifications to restore the preferred volume.",
     "homepage": "https://github.com/marcmy/MicVolumeGuard",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://nightly.link/marcmy/MicVolumeGuard/actions/runs/49931670874/MicVolumeGuard-native-windows.zip",
-            "hash": "a57b4065cbef6ed4d5b6031387521ab9e55896ed6110c9b5fff8a6929cb146ef"
+            "url": "https://nightly.link/marcmy/MicVolumeGuard/actions/runs/50674114354/MicVolumeGuard-native-windows.zip",
+            "hash": "89d0b2e63b8f2905b582813f8af762275e9e656f44a2918abdcbb3aeb82dca4e"
         }
     },
     "bin": [
