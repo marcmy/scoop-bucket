@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/ec-/Quake3e/releases/download/latest/quake3e-windows-mingw-x86_64.zip",
-            "hash": "34d25162026120b3ac87f14b1b2f86ef3daef1625af484defcd30b57670d050b",
+            "hash": "6f00996f69b361f6f6e8fbe8316f791aa4fcf63bf0f3afe6f4da0f22eb56f2e7",
             "bin": [
                 [
                     "quake3e.x64.exe",
@@ -24,7 +24,7 @@
         },
         "32bit": {
             "url": "https://github.com/ec-/Quake3e/releases/download/latest/quake3e-windows-mingw-x86.zip",
-            "hash": "f2d78b60624c12fcf9312d10c23e7ca3ad004df08842d1b21c665b30d1a4caaf",
+            "hash": "9b23601c1df8825cd247f06b7bf4b6f30853619944cc32b0f5877654a4a2a722",
             "bin": [
                 [
                     "quake3e.exe",
