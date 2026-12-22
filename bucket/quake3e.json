@@ -1,5 +1,5 @@
 {
-    "version": "2026.12.22.06",
+    "version": "2026.12.22.08",
     "description": "Quake III engine fork focused on performance, fixes and QoL (Quake3e).",
     "homepage": "https://github.com/ec-/Quake3e",
     "license": "GPL-2.0-or-later",
