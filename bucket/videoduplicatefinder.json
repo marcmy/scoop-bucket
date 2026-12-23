@@ -1,12 +1,12 @@
 {
     "homepage": "https://github.com/0x90d/videoduplicatefinder",
     "description": "Video Duplicate Finder is a cross-platform software to find duplicated video (and image) files on hard disk based on similiarity",
-    "version": "4.1.0-git-20261115-1146",
+    "version": "4.1.0-git-20261223-0644",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": "https://github.com/0x90d/videoduplicatefinder/releases/download/4.1.x/GUI-win-x64.zip",
-            "hash": "ca2d025ac40f1ec2df7d247ff9e13542382ea5c3cc2f7551634037e74c2de188"
+            "hash": "51a267b57520c3bf0f60abfc7b0590f68fff4de90fff601683afba5d99d712ee"
         }
     },
     "shortcuts": [
