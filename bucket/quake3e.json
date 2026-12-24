@@ -1,12 +1,12 @@
 {
-    "version": "2026.12.22.08",
+    "version": "2026.12.24.04",
     "description": "Quake III engine fork focused on performance, fixes and QoL (Quake3e).",
     "homepage": "https://github.com/ec-/Quake3e",
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
             "url": "https://github.com/ec-/Quake3e/releases/download/latest/quake3e-windows-mingw-x86_64.zip",
-            "hash": "6f00996f69b361f6f6e8fbe8316f791aa4fcf63bf0f3afe6f4da0f22eb56f2e7",
+            "hash": "220336a8d2c8d490584def2a08e7f0f033ced8bf24a73e0df5d707b24fc38405",
             "bin": [
                 [
                     "quake3e.x64.exe",
@@ -24,7 +24,7 @@
         },
         "32bit": {
             "url": "https://github.com/ec-/Quake3e/releases/download/latest/quake3e-windows-mingw-x86.zip",
-            "hash": "9b23601c1df8825cd247f06b7bf4b6f30853619944cc32b0f5877654a4a2a722",
+            "hash": "f597f271635ea7da712fc954999ce49dadfe865824e7b60e752781ba20801788",
             "bin": [
                 [
                     "quake3e.exe",
