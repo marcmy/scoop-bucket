@@ -1,13 +1,13 @@
 {
-    "version": "22.5.0.2212",
+    "version": "22.5.0.2219",
     "description": "Screen capture, file sharing and productivity tool. Development build using the native installer.",
     "homepage": "https://getsharex.com/",
     "license": "GPL-3.0-only",
     "notes": "Tracks installer builds published to ShareX/DevBuilds.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ShareX/DevBuilds/releases/download/v22.5.0.2212/ShareX-22.5.0.2212-setup-x64.exe",
-            "hash": "61b052078112fd042a9e5c5a50947311793fe6ef0a58cdf080f3721a419991f1"
+            "url": "https://github.com/ShareX/DevBuilds/releases/download/v22.5.0.2219/ShareX-22.5.0.2219-setup-x64.exe",
+            "hash": "63ec9bbb090999a5f28b58984cb38c8e613ce17be240e339d4cdb404d9ebe352"
         }
     },
     "installer": {
